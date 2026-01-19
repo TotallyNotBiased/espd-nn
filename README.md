@@ -1,6 +1,6 @@
 # espd-nn
 
-This repository is an attempt to iterate on and explore the speed control reinforcement learning (SCoRL) algorithm proposed by An et al. (2025) in this [paper](https://arxiv.org/html/2503.06627v1) for the purposes of detection via online grooming.
+This repository is an attempt to iterate on and explore the speed control reinforcement learning (SCoRL) algorithm proposed by An et al. (2025) in this [paper](https://arxiv.org/html/2503.06627v1) for the purposes of detection of online grooming.
 
 ## Instructions
 
